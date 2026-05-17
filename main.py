@@ -17,5 +17,5 @@ def moving_average(x, window=3):
 
 print("移動平均:", moving_average(data))
 
-prediction = np.mean(data[-3:])
+prediction = np.mean(data[-5:])
 print("次の予測値:", prediction)
